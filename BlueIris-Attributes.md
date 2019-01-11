@@ -1,17 +1,18 @@
 The BlueIris object stores the server information in its attributes property.
 
-If you create a BlueIris object, there is some information it gets when it gets logged in:
+If you create a BlueIris object, the server sends back information about itself.
 
-_Some of these values the library discards and doesn't retain. The retained values are in bold._
-
+_We Retain these values_
 - **system name**
 - **admin**
 - **ptz**
-- audio
 - **clips**
-- streamtimelimit
-- dio
 - **version**
+- **profiles**
+- **schedules**
+
+_We ignore these values_
+- audio
 - license
 - support
 - user
@@ -21,8 +22,6 @@ _Some of these values the library discards and doesn't retain. The retained valu
 - streams
 - sounds
 - www_sounds
-- **profiles**
-- **schedules**
 
 If you run `.update_all_information()` it will run the following JSON commands to your Blue Iris server:
 
