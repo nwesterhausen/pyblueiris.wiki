@@ -128,7 +128,7 @@ Then your BlueIris.attributes property looks like this:
         'date': 1547220583,
         'count': '23',
         'level': 10,
-        'obj': 'hass',
+        'obj': '[REDACTED USERNAME]',
         'msg': '[REDACTED IP]: Login'
     } ...],
     'sysconfig': {
