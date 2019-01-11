@@ -35,7 +35,7 @@ If you run `.update_all_information()` it will run the following JSON commands t
 
 Then your BlueIris.attributes property looks like this:
 
-```json
+```js
 {
     'name': 'Edgewood',
     'profiles': ['Inactive', 'Active', 'Work hours', 'Profile 3', 'Profile 4', 'Profile 5', 'Profile 6', 'Profile 7'],
